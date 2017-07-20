@@ -7,7 +7,7 @@ Submit a pull request from your branch into develop, and assign it to either _mg
 #### Snapshots
 After feature branch has been merged into develop branch, deploy needs to be done to the snapshot repository.
  - Ensure the correct version is set to the pom, and that it is a snapshot
- - Run the maven deploy goal
+ - Run the maven deploy goal `mvn clean deploy`
 
 #### Javadocs
 Each merge into develop should also have the javadocs updated. To do this, follow the below steps:
