@@ -25,5 +25,6 @@ When ready for a full release, follow the below flow:
  - Run the maven deploy goal
  - Log in to [Sonatype](https://oss.sonatype.org/#stagingRepositories)
  - Search for _selenified_, and select release
+ - Add Release to GihHub releases page
 
 ### Hotfixes
