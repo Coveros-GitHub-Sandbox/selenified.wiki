@@ -26,7 +26,7 @@ When ready for a full release, follow the below flow:
  - Log in to [Sonatype](https://oss.sonatype.org/#stagingRepositories)
  - Search for _selenified_, and select release
  - Add Release to GihHub releases page
- - Update release information on Coveros Selenified Information page
+ - Update release information on Coveros site [Selenified Information](https://www.coveros.com/products/selenified/)
  - Update download information on Coveros Selenified Contact page
 
 ### Hotfixes
