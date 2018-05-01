@@ -10,6 +10,11 @@
 
 [Selenified and Web Services - Moving Beyond The Browser](https://www.coveros.com/selenified-web-services-moving-beyond-browser/)
 
+[Using the Page Object Pattern with Selenium](https://www.coveros.com/using-the-page-object-model-pattern-for-selenium-tests/)
+
+[Importance of Testing Frameworks](https://www.coveros.com/importance-testing-frameworks/)
+
+[Running Selenium Tests with Maven](https://www.coveros.com/running-selenium-tests-with-maven/)
 ### Vlogs
 
 [How to Write Page Object Model Tests using Selenified](https://www.coveros.com/write-page-object-model-tests-using-selenified/)
