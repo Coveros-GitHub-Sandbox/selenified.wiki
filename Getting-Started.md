@@ -4,7 +4,7 @@ Update your pom.xml file to include
 `<dependency>
  <groupId>com.coveros</groupId>
  <artifactId>selenified</artifactId>
- <version>2.0.0</version>
+ <version>3.0.1</version>
  <scope>test</scope>
 </dependency>`
 ### Ant
