@@ -17,3 +17,5 @@ The Selenified Test Framework provides mechanisms for simply testing application
   * Maven
   * Gradle
   * Ant/Ivy
+
+## Javadocs can be found on [github.io](https://coveros.github.io/selenified/)[https://coveros.github.io/selenified/]
