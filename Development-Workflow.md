@@ -10,13 +10,7 @@ After feature branch has been merged into develop branch, deploy needs to be don
  - Run the maven deploy goal `mvn clean deploy`
 
 #### Javadocs
-Each merge into develop should also have the javadocs updated. To do this, follow the below steps:
- - Navigate to the javadoc location `cd target/apidocs`
- - If not already setup, initialize it as a git repo `git init`
- - Add the existing remote for the javadocs `git remote add javadoc git@github.com:msaperst/msaperst.github.io.git`
- - To preserve our git history, pull in the old history `git fetch --depth=1 javadoc master`
- - Add all of your updates, and don't worry about merges `git add --all; git commit -m "Adding updates for XXX"; git merge --no-edit -s ours remotes/javadoc/master`
- - Finally, push the code `git push javadoc master`
+Javadocs are hosted for the master branch on github.io. Ensure the /docs folder is checked in with changes to the develop folder. When a release is performed, merge these into master, and github will automatically update the javadocs
 
 ### Release
 When ready for a full release, follow the below flow:
