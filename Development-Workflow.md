@@ -12,15 +12,22 @@ After feature branch has been merged into develop branch, deploy needs to be don
 #### Javadocs
 Javadocs are hosted for the master branch on github.io. Ensure the /docs folder is checked in with changes to the develop folder. When a release is performed, merge these into master, and github will automatically update the javadocs
 
+### Versioning
+We are using SemVer (Semantic Versioning) for our version tracking.
+ * Major version keeps in sync with Selenium major version
+ * Minor version increments for added functionality that has incompatible changes
+ * Point version increments for added functionality in a backwards-compatible manner
+
 ### Release
 When ready for a full release, follow the below flow:
- - Develop needs to be merged into master
- - Ensure the correct version is set in the pom, and that it is a _not_ a snapshot
- - Run the maven deploy goal
- - Log in to [Sonatype](https://oss.sonatype.org/#stagingRepositories)
- - Search for _selenified_, and select release
- - Add Release to GitHub releases page
- - Update release information on Coveros site [Selenified Information](https://www.coveros.com/products/selenified/)
+ * Release Code
+   1. Develop needs to be merged into master
+   2. Ensure the correct version is set in the pom, and that it is a _not_ a snapshot
+   3. Run the maven deploy goal
+   4. Log in to [Sonatype](https://oss.sonatype.org/#stagingRepositories)
+   5. Search for _selenified_, and select release
+ * Add Release to GitHub releases page
+ * Update release information on Coveros site [Selenified Information](https://www.coveros.com/products/selenified/)
  - Update download information on Coveros Selenified Contact page
 
 ### Hotfixes
