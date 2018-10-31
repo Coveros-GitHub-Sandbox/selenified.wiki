@@ -10,6 +10,6 @@ Judging criteria include, but are not limited to:
  * How thoroughly tested the new feature is.
 
 ## Announcing the Winner
-The winner of the coding challenge will be announced at the end of Coveros' talk (which will take place on Tuesday, November 13 at 12:00 PM).  This individual will receive their very own Raspberry Pi 3.
+The winner of the coding challenge will be announced at the end of Coveros' talk (which will take place on Tuesday, November 13 at 12:30 PM).  This individual will receive their very own Raspberry Pi 3.
 
 A workshop where all participants can discuss their features and how they can be improved will take place sometime after the talk has been given (date, time, and location to be determined).
