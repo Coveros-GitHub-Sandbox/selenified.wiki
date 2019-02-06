@@ -61,7 +61,7 @@ task selenified(type: Test) {
 ```
 To override these parameters from the command-line, you'll want to pass in the variable name proceeded by a `-D` and set the desired value. For example, to change threading from the default 5 to 2, the below command would be used:
 ```bash
-gradle selenified -Dthreads=5
+gradle selenified -Dthreads=2
 ```
 
 ## Full Example
