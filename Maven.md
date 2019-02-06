@@ -100,7 +100,7 @@ Then these variable names can be passed into the failsafe plugin.
 ```
 To override these parameters from the command-line, you'll want to pass in the variable name proceeded by a `-D` and set the desired value. For example, to change threading from the default 5 to 2, the below command would be used:
 ```bash
-mvn verify -Dfailsafe.threads=5
+mvn verify -Dfailsafe.threads=2
 ```
 
 ## Full Example
