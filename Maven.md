@@ -38,7 +38,7 @@ mvn verify
 ```
 
 ## Additional Run Parameters
-If everything is setup properly, no runtime parameters are required, but many can be provided to change and optimized run performance. This and should be done by configuring the maven failsafe plugin. Several options exist to change how your tests are run.
+If everything is setup properly, no runtime parameters are required, but many can be provided to change and optimized run performance. This can and should be done by configuring the maven failsafe plugin. Several options exist to change how your tests are run.
 
 | Configuration | Description |
 | --- | --- |
