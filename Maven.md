@@ -51,7 +51,6 @@ If everything is setup properly, no runtime parameters are required, but many ca
 More options can he found [here](https://maven.apache.org/surefire/maven-failsafe-plugin/examples/testng.html). It's best to set most of these configuration values up as parameters, so that they can be easily overridden from the command-line.
 ```xml
 <properties>
-    <maven.failsafe.plugin.version>2.21.0</maven.failsafe.plugin.version>
     <!-- Test run information -->
     <failsafe.threads>5</failsafe.threads>
     <failsafe.verbosity>0</failsafe.verbosity>
@@ -66,7 +65,7 @@ Then these variable names can be passed into the failsafe plugin.
 <plugin>
     <groupId>org.apache.maven.plugins</groupId>
     <artifactId>maven-failsafe-plugin</artifactId>
-    <version>${maven.failsafe.plugin.version}</version>
+    <version>3.0.0-M3</version>
     <configuration>
         <parallel>methods</parallel>
         <threadCount>${failsafe.threads}</threadCount>
@@ -91,8 +90,8 @@ Then these variable names can be passed into the failsafe plugin.
     </configuration>
     <executions>
         <execution>
-            <id>verify</id>
             <goals>
+                <goal>integration-test</goal>
                 <goal>verify</goal>
             </goals>
         </execution>
@@ -112,8 +111,8 @@ mvn verify -Dfailsafe.threads=5
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>my.company</groupId>
-    <artifactId>selenified.tests</artifactId>
+    <groupId>com.coveros</groupId>
+    <artifactId>selenified-maven-example</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <prerequisites>
@@ -121,25 +120,16 @@ mvn verify -Dfailsafe.threads=5
     </prerequisites>
 
     <properties>
-        <!-- General Java properties -->
-        <java.version>1.8</java.version>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-
         <!-- Test run information -->
         <failsafe.threads>5</failsafe.threads>
         <failsafe.verbosity>0</failsafe.verbosity>
         <failsafe.groups.include></failsafe.groups.include>
-        <failsafe.groups.exclude>browser</failsafe.groups.exclude>
-        <failsafe.files.include>**/*IT.java</failsafe.files.include>
+        <failsafe.groups.exclude></failsafe.groups.exclude>
+        <failsafe.files.include></failsafe.files.include>
         <failsafe.files.exclude></failsafe.files.exclude>
-
-        <!-- Additional plugin versions -->
-        <maven.failsafe.plugin.version>3.0.0-M3</maven.failsafe.plugin.version>
     </properties>
 
-    <name>Selenified Tests</name>
-    <description>Some description</description>
+    <name>Selenified Maven Example</name>
 
     <dependencies>
         <dependency>
@@ -155,7 +145,7 @@ mvn verify -Dfailsafe.threads=5
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-failsafe-plugin</artifactId>
-                <version>${maven.failsafe.plugin.version}</version>
+                <version>3.0.0-M3</version>
                 <configuration>
                     <parallel>methods</parallel>
                     <threadCount>${failsafe.threads}</threadCount>
@@ -180,8 +170,8 @@ mvn verify -Dfailsafe.threads=5
                 </configuration>
                 <executions>
                     <execution>
-                        <id>verify</id>
                         <goals>
+                            <goal>integration-test</goal>
                             <goal>verify</goal>
                         </goals>
                     </execution>
@@ -191,3 +181,6 @@ mvn verify -Dfailsafe.threads=5
     </build>
 </project>
 ```
+
+## Sample Project
+A sample maven project can be found [here](https://github.com/Coveros/selenified-maven-example)
