@@ -39,11 +39,15 @@ mvn verfiy
 
 ## Additional Run Parameters
 If everything is setup properly, no runtime parameters are required, but many can be provided to change and optimized run performance. This and should be done by configuring the maven failsafe plugin. Several options exist to change how your tests are run.
+
+| Configuration | Description |
+| --- | --- |
 | `threadCount` | how many tests do you want to run in parallel |
 | `verbosity` | how much logging is desired |
 | `listener` | if you want to loop through multiple browsers for the same test, use the custom Selenified `Transformer` |
 | `groups` | what tests do you want to include or exclude in the test run based on the provided groups tagging |
 | `files` | what tests do you want to include or exclude in the test run based on the test file names |
+
 It's best to set some standard values like in the above, and these can then be simply overridden from the command-line. More options can he found [here](https://maven.apache.org/surefire/maven-failsafe-plugin/examples/testng.html). An example failsafe plugin configuration is below:
 ```xml
 <maven.failsafe.plugin.version>2.21.0</maven.failsafe.plugin.version>
