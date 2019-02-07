@@ -120,7 +120,10 @@ mvn verify -Dfailsafe.threads=2
     </prerequisites>
 
     <properties>
-        <!-- Test run information -->
+        <!-- General Project Settings -->
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
+        <!-- Test Run Information -->
         <failsafe.threads>5</failsafe.threads>
         <failsafe.verbosity>0</failsafe.verbosity>
         <failsafe.groups.include></failsafe.groups.include>
