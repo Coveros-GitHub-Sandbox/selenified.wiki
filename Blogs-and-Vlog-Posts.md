@@ -34,6 +34,8 @@ Selenified was initially released as the SecureCI Testing Framework. It has sinc
 
 [Selenified 3.0.4 Release](https://www.coveros.com/selenified-3-0-4-release/)
 
+[Running Selenified within Docker](https://www.coveros.com/running-selenified-within-docker/)
+
 ### Selenium and Testing Patterns
 [Using the Page Object Pattern with Selenium](https://www.coveros.com/using-the-page-object-model-pattern-for-selenium-tests/)
 
