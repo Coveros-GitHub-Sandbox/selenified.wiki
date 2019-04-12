@@ -2,7 +2,7 @@
 Selenified is designed to work seamlessly in your gradle project, whether it is a new one, or existing one. Ensure you are using the standard gradle project [setup](https://docs.gradle.org/current/userguide/organizing_gradle_projects.html).
 
 ## Dependencies
-First thing to do is to add Selenified as a dependency.Update your `build.gradle` file to include (or add the `testCompile` line to your current dependencies).
+First thing to do is to add Selenified as a dependency. Update your `build.gradle` file to include (or add the `testCompile` line to your current dependencies).
 ```groovy
 dependencies {
     testCompile group: 'com.coveros', name: 'selenified', version: '3.0.4'
@@ -25,16 +25,16 @@ gradle selenified
 ```
 
 ## Additional Run Parameters
-If everything is setup properly, no runtime parameters are required, but many can be provided to change and optimized run performance. This can and should be done by adding configuration the `selenified` task. Several options exist to change how your tests are run.
+If everything is set up properly, no runtime parameters are required, but many can be provided to change and optimize runtime performance. This can and should be done by adding configuration for the `selenified` task. Several options exist to change how your tests are run.
 
 | Configuration | Description |
 | --- | --- |
-| `threads` | how many tests do you want to run in parallel |
+| `threads` | how many tests you want to run in parallel |
 | `logging` | how much verbosity in the logging is desired |
 | `listener` | if you want to loop through multiple browsers for the same test, use the custom Selenified `Transformer` |
 | `groups` | what tests do you want to include or exclude in the test run based on the provided groups tagging |
 
-Then these variables can be setup and configured in the selenified block.
+Then these variables can be set up and configured in the selenified block.
 ```groovy
 task selenified(type: Test) {
     def threads = System.getProperty("threads") ? System.getProperty("threads") : 5
