@@ -38,11 +38,11 @@ mvn verify
 ```
 
 ## Additional Run Parameters
-If everything is setup properly, no runtime parameters are required, but many can be provided to change and optimized run performance. This can and should be done by configuring the maven failsafe plugin. Several options exist to change how your tests are run.
+If everything is set up properly, no runtime parameters are required, but many can be provided to change and optimize runtime performance. This can and should be done by configuring the maven failsafe plugin. Several options exist to change how your tests are run.
 
 | Configuration | Description |
 | --- | --- |
-| `threadCount` | how many tests do you want to run in parallel |
+| `threadCount` | how many tests you want to run in parallel |
 | `verbosity` | how much logging is desired |
 | `listener` | if you want to loop through multiple browsers for the same test, use the custom Selenified `Transformer` |
 | `groups` | what tests do you want to include or exclude in the test run based on the provided groups tagging |
@@ -98,7 +98,7 @@ Then these variable names can be passed into the failsafe plugin.
     </executions>
 </plugin>
 ```
-To override these parameters from the command-line, you'll want to pass in the variable name proceeded by a `-D` and set the desired value. For example, to change threading from the default 5 to 2, the below command would be used:
+To override these parameters from the command-line, you'll want to pass in the variable name preceded by a `-D` and set the desired value. For example, to change threading from the default 5 to 2, the below command would be used:
 ```bash
 mvn verify -Dfailsafe.threads=2
 ```
