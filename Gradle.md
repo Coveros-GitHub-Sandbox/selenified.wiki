@@ -109,4 +109,4 @@ task selenified(type: Test) {
 ```
 
 ## Sample Project
-A sample maven project can be found [here](https://github.com/Coveros/selenified-gradle-example)
+A sample gradle project can be found [here](https://github.com/Coveros/selenified-gradle-example)
