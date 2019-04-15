@@ -27,7 +27,7 @@ If following the setup indicated, you'll need to add a target to execute your te
     </java>
 </target>
 ```
-This assumes that a java class exists called `SampleIT.java` with your functional tests. Alternatively, you could specify a `testng.xml` file which contains test packages, classes, or methods to run. Then from the command line run
+This assumes that a Java class called `SampleIT.java` exists and contains your functional tests. Alternatively, you could specify a `testng.xml` file which contains test packages, classes, or methods to run. Then from the command line run
 ```bash
 ant selenified
 ```
