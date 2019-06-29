@@ -22,7 +22,10 @@ We are using SemVer (Semantic Versioning) for our version tracking.
 When ready for a full release, follow the below flow:
  * Release Code
    1. Develop needs to be merged into master
-   2. Ensure the correct version is set in the pom, and that it is a _not_ a snapshot
+     * Create a release branch off develop
+     * Ensure the correct version is set in the pom, and that it is a _not_ a snapshot
+     * Generate the javadocs
+     * Merge release branch into master
    3. Run the maven deploy goal
    4. Log in to [Sonatype](https://oss.sonatype.org/#stagingRepositories)
    5. Search for _selenified_, and select release
