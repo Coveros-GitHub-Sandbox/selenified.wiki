@@ -20,17 +20,17 @@ We are using SemVer (Semantic Versioning) for our version tracking.
 
 ### Release
 When ready for a full release, follow the below flow:
- * Release Code
-   1. Develop needs to be merged into master
-     * Create a release branch off develop
-     * Ensure the correct version is set in the pom, and that it is a _not_ a snapshot
-     * Generate the javadocs
-     * Merge release branch into master
-   3. Run the maven deploy goal
-   4. Log in to [Sonatype](https://oss.sonatype.org/#stagingRepositories)
-   5. Search for _selenified_, and select release
- * Add Release to GitHub releases page
- * Update release information on Coveros site [Selenified Information](https://www.coveros.com/products/selenified/)
- * Update download information on Coveros Selenified Contact page
+1. Release Code
+    1. Develop needs to be merged into master
+        1. Create a release branch off develop
+        2. Ensure the correct version is set in the pom, and that it is a _not_ a snapshot
+        3. Generate the javadocs
+        4. Merge release branch into master
+    3. Run the maven deploy goal
+    4. Log in to [Sonatype](https://oss.sonatype.org/#stagingRepositories)
+    5. Search for _selenified_, and select release
+2. Add Release to GitHub releases page
+3. Update release information on Coveros site [Selenified Information](https://www.coveros.com/products/selenified/)
+4. Update download information on Coveros Selenified Contact page
 
 ### Hotfixes
